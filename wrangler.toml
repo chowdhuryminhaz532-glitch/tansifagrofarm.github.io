@@ -1,0 +1,13 @@
+name = "tansif-agro-farm-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tansif-agro-farm-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "tansif-agro-farm-images"
