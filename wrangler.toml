@@ -7,7 +7,3 @@ binding = "DB"
 database_name = "tansif-agro-farm-db"
 database_id = "324f0895-a471-4229-b880-4228b8856dc5"
 migrations_dir = "migrations"
-
-[[r2_buckets]]
-binding = "IMAGES"
-bucket_name = "tansif-agro-farm-images"
