@@ -5,7 +5,7 @@ compatibility_date = "2026-12-16"
 [[d1_databases]]
 binding = "DB"
 database_name = "tansif-agro-farm-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "324f0895-a471-4229-b880-4228b8856dc5"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
